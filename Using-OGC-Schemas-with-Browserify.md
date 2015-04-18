@@ -5,7 +5,7 @@
 * Require `ogc-schemas/lib/<Mapping>`(for required [OGC Schemas mappings](https://github.com/highsource/ogc-schemas/tree/master/scripts/lib))
 * Build `browserify app.js -o bundle.js`
 
-# Example - Parsing a WMS GetCapabilities Response
+# Example
 
 ```javascript
 var Jsonix = require('jsonix').Jsonix;
